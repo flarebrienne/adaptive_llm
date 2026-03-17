@@ -1,0 +1,39 @@
+{
+  "llada-instruct": {
+    "gsm8k": {
+      "vanilla": {
+        "method": "vanilla",
+        "accuracy": 70.0,
+        "avg_time": 3.4279683351516725,
+        "throughput_tps": 74.679803011854,
+        "per_sample_tps": 74.67980301185399,
+        "total_tokens": 2560,
+        "total_time": 34.279683351516724,
+        "total": 10,
+        "correct": 7
+      },
+      "esdllm": {
+        "method": "esdllm",
+        "accuracy": 70.0,
+        "avg_time": 2.858332633972168,
+        "throughput_tps": 89.56270412944973,
+        "per_sample_tps": 89.56270412944973,
+        "total_tokens": 2560,
+        "total_time": 28.58332633972168,
+        "total": 10,
+        "correct": 7
+      },
+      "adaptive": {
+        "method": "adaptive",
+        "accuracy": 70.0,
+        "avg_time": 1.3252604246139525,
+        "throughput_tps": 96.58479014589626,
+        "per_sample_tps": 96.58479014589628,
+        "total_tokens": 1280,
+        "total_time": 13.252604246139526,
+        "total": 10,
+        "correct": 7
+      }
+    }
+  }
+}

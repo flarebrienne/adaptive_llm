@@ -1,0 +1,56 @@
+{
+  "llada-instruct": {
+    "gsm8k": {
+      "vanilla": {
+        "method": "vanilla",
+        "accuracy": 77.0,
+        "avg_time": 2.8172625923156738,
+        "throughput_tps": 90.86834883559027,
+        "total": 100,
+        "correct": 77
+      },
+      "esdllm": {
+        "method": "esdllm",
+        "accuracy": 78.0,
+        "avg_time": 2.0167249703407286,
+        "throughput_tps": 126.93847885304282,
+        "total": 100,
+        "correct": 78
+      },
+      "adaptive": {
+        "method": "adaptive",
+        "accuracy": 73.0,
+        "avg_time": 0.8539843130111694,
+        "throughput_tps": 149.88565720682723,
+        "total": 100,
+        "correct": 73
+      }
+    },
+    "hellaswag": {
+      "vanilla": {
+        "method": "vanilla",
+        "accuracy": 67.0,
+        "avg_time": 2.8905008006095887,
+        "throughput_tps": 88.56596751193122,
+        "total": 100,
+        "correct": 67
+      },
+      "esdllm": {
+        "method": "esdllm",
+        "accuracy": 67.0,
+        "avg_time": 2.0852945828437806,
+        "throughput_tps": 122.76442959482728,
+        "total": 100,
+        "correct": 67
+      },
+      "adaptive": {
+        "method": "adaptive",
+        "accuracy": 68.0,
+        "avg_time": 0.893219621181488,
+        "throughput_tps": 143.301822938787,
+        "total": 100,
+        "correct": 68
+      }
+    }
+  }
+}

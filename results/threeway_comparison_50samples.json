@@ -1,0 +1,56 @@
+{
+  "dream-instruct": {
+    "gsm8k": {
+      "vanilla": {
+        "method": "vanilla",
+        "accuracy": 74.0,
+        "avg_time": 2.14308434009552,
+        "throughput_tps": 119.45400151101367,
+        "total": 50,
+        "correct": 37
+      },
+      "esdllm": {
+        "method": "esdllm",
+        "accuracy": 78.0,
+        "avg_time": 1.4628014087677002,
+        "throughput_tps": 175.0066676621953,
+        "total": 50,
+        "correct": 39
+      },
+      "adaptive": {
+        "method": "adaptive",
+        "accuracy": 74.0,
+        "avg_time": 1.0121052408218383,
+        "throughput_tps": 189.70359233007656,
+        "total": 50,
+        "correct": 37
+      }
+    },
+    "hellaswag": {
+      "vanilla": {
+        "method": "vanilla",
+        "accuracy": 2.0,
+        "avg_time": 2.1657964611053466,
+        "throughput_tps": 118.20131974421389,
+        "total": 50,
+        "correct": 1
+      },
+      "esdllm": {
+        "method": "esdllm",
+        "accuracy": 2.0,
+        "avg_time": 1.477003779411316,
+        "throughput_tps": 173.32386251715144,
+        "total": 50,
+        "correct": 1
+      },
+      "adaptive": {
+        "method": "adaptive",
+        "accuracy": 2.0,
+        "avg_time": 0.3238938283920288,
+        "throughput_tps": 197.59561433364772,
+        "total": 50,
+        "correct": 1
+      }
+    }
+  }
+}
